@@ -4,7 +4,7 @@ name = "exe-loader"
 version = "0.1.0"
 
 [dependencies]
-tempfile = "3.23.0"
+tempfile = "3.24.0"
 tls_lib = {path = "../tls-lib"}
 windows = {version = "0.62", features = [
   "Win32_System_LibraryLoader",
